@@ -3,11 +3,130 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
+    <title>Harvest Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Hello, world!</h1>
+    
+<nav class="navbar sm:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#home">Harvest Table</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#menu">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#schedule">Schedule</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#tickets">Tickets</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#donations">Donations</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#location">Location</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+
+<header id="home">
+  <div class="container hero">
+    <div class="hero-text">
+      
+      <p class="hero-label">Marlboro Neighbors Helping Neighbors presents</p>
+      <h1>Harvest<br>Table</h1>
+      <p>A Community Thanksgiving Dinner</p>
+      
+      <div class="hero-date">
+        <p>Saturday, November 28, 2026</p>
+        <p>15:00 - 19:00</p>
+      </div>
+
+      <p>Marlboro Recreation center<br>1996 Recreation Way, Marlboro, NJ 07746</p>
+      <div class="mt-4">
+        <a class="btn-solid" href="#tickets">Get Tickets</a>
+        <a class="btn-outline" href="#location">Directions</a>
+      </div>
+
+    </div>    
+  </div>
+</header>
+
+<main>
+  
+<section id="menu">
+  <h2>Thanksgiving Menu</h2>
+  <h3>Main Dishes</h3>
+  <ul>
+  <li>Roast turkey</li>
+  <li>Honey-glazed ham</li>
+  <li>Stuffed acorn squash (vegetarian)</li>
+</ul>
+
+
+<h3>Side Dishes</h3>
+<ul>
+  <li>Mashed potatoes</li>
+  <li>Stuffing</li>
+  <li>Mac & Cheese</li>
+  <li>Green beans</li>
+  <li>Cranberry sauce</li>
+  <li>Cornbread</li>
+</ul>
+
+<h3>Desserts</h3>
+<ul>
+  <li>Pumpkin pie</li>
+  <li>Apple pie</li>
+</ul>
+
+<h3>Drinks</h3>
+<ul>
+  <li>Warm apple cider</li>
+  <li>Water</li>
+  <li>Coffee</li>
+</ul>
+
+</section>
+
+<section id="schedule">
+</section>
+
+<section id="tickets">
+</section>
+
+<section id="donations">
+</section>
+
+<section id="location">
+</section>
+
+</main>
+
+<footer>
+  
+</footer>
+
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
   </body>
 </html>
