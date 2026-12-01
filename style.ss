@@ -6,6 +6,10 @@
   --c5: #ffffff;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--c1);
   color: var(--c2);
@@ -37,7 +41,7 @@ address {
   font-style: normal;
 }
 
-<!-- navbar -->
+ /* navbar */
 
 .navbar {
   background: var(--c1);
@@ -62,7 +66,7 @@ address {
   color: var(--c1);
 }
 
-<!-- hero -->
+ /* hero */
 
 .hero {
   display: grid;
@@ -124,7 +128,7 @@ address {
   }
 }
 
-    <!-- panels -->
+ /* panels */
 .panel {
   background: var(--c5);
   border: 2px solid var(--c2);
@@ -156,7 +160,7 @@ address {
 }
 
 
-<!-- sections -->
+ /* sections */
 
 section {
   padding: 4rem 0;
@@ -181,7 +185,7 @@ h3 {
   margin-bottom: 1rem;
 }
 
-<!-- buttons -->
+ /* buttons */
 
 .btn-solid,
 .btn-outline {
@@ -220,7 +224,7 @@ h3 {
   box-shadow: 8px 8px 0 var(--c3);
 }
 
-<!-- grid -->
+ /* grid */
 
 .grid {
   display: grid;
@@ -236,7 +240,8 @@ h3 {
 @media (min-width: 1024px) {
   .grid-4 { grid-template-columns: repeat(4, 1fr); }
 }
-<!-- schedule -->
+
+ /* schedule */
 
 .schedule {
   list-style: none;
@@ -275,7 +280,7 @@ h3 {
   }
 }
 
-<!-- mobile -->
+ /* mobile */
 
 .mobile-bar {
   position: fixed;
@@ -290,7 +295,7 @@ h3 {
 .mobile-bar a {
   flex: 1;
   padding: 1rem 0;
-  color: var(--c1);
+  color: var(--c5);
   text-align: center;
   text-decoration: none;
   font-weight: 700;
@@ -308,13 +313,22 @@ h3 {
   }
 }
 
-<!-- footer -->
+ /* footer */
+
 footer {
   padding: 2.5rem 0;
-  background: var(--c2);
-  color: var(--c1);
+  background: var(--c3);
+  color: var(--c5);
+  border-top: 2px solid var(--c2);
 }
 
 footer a {
-  color: var(--c1);
+  color: var(--c5);
+}
+
+.credit {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
 }
