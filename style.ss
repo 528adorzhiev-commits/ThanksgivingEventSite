@@ -124,6 +124,38 @@ address {
   }
 }
 
+    <!-- panels -->
+.panel {
+  background: var(--c5);
+  border: 2px solid var(--c2);
+  padding: 1.5rem;
+  box-shadow: 6px 6px 0 var(--c2);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.panel:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--c3);
+}
+
+.panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.panel li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--c1);
+}
+
+.big {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+
 <!-- sections -->
 
 section {
@@ -274,4 +306,15 @@ h3 {
   .mobile-bar {
     display: none;
   }
+}
+
+<!-- footer -->
+footer {
+  padding: 2.5rem 0;
+  background: var(--c2);
+  color: var(--c1);
+}
+
+footer a {
+  color: var(--c1);
 }
